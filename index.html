@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Comprobante SPEI</title>
+
+<style>
+body{
+font-family: Arial;
+background:#f3f4f6;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.box{
+background:white;
+padding:40px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+padding:10px 20px;
+background:#2563eb;
+border:none;
+color:white;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+#troll{
+display:none;
+color:red;
+margin-top:20px;
+font-size:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Error al verificar depósito</h2>
+<p>El sistema SPEI necesita validar la operación.</p>
+
+<button onclick="mostrar()">Ver detalles</button>
+
+<div id="troll">
+😂 Pobre pendejo, caíste.<br><br>
+Deja de estafar gente.
+</div>
+
+</div>
+
+<script>
+function mostrar(){
+document.getElementById("troll").style.display="block"
+}
+</script>
+
+</body>
+</html>
